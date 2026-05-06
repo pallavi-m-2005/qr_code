@@ -11,7 +11,7 @@ if st.button("Generate QR"):
     qr.save("qr.png")
 
     img = Image.open("qr.png")
-    st.image(img_caption = "Generated QR Code")
+    st.image(img, caption = "Generated QR Code")
 
     with open("qr.png", "rb") as f:
       st.download_button("Download Qr", f, file_name = "qr.png")
